@@ -1,5 +1,8 @@
-Welcome to the All-for-One-Rentals wiki!
+# All in One Rentals 
+Entwicklungsprojekt WebDevelopment SS18/19
+Carlos,Felix,Marius
 
+***
 
 ## Filterfunktion 
 Leihanbieter auswählen ( ggf merken wen man gewählt hat für nachstes mal ) 
