@@ -2,7 +2,7 @@ Welcome to the All-for-One-Rentals wiki!
 
 
 ## Filterfunktion 
-- Leihanbieter auswählen ( ggf merken wen man gewählt hat für nachstes mal ) 
+### Leihanbieter auswählen ( ggf merken wen man gewählt hat für nachstes mal ) 
 
 ## Darstellen der Fahrräder auf einer Karte
 
