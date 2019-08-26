@@ -1,18 +1,17 @@
-# All in One Rentals 
+# All-for-One-Rentals
 
 Entwicklungsprojekt WebDevelopment SS18/19
 
 Carlos,Felix,Marius
 
 
-***
-# Hauptfunktionalität
+## Hauptfunktionalität
 
+* Darstellen der Fahrzeuge Leihfahrzeuge verschiedener Anbieter in der Umgebung auf einer Karte
 
-## Filterfunktion 
-Leihanbieter auswählen ( ggf merken wen man gewählt hat für nachstes mal ) 
+* Filterfunktion 
+Leihanbieter auswählen (ggf. merken wen man gewählt hat für nächstes mal) 
 
-## Darstellen der Fahrräder auf einer Karte
+* Das nächste Fahrzeug anzeigen (unabhängig des Anbieter und der Fahrzeugklasse) 
 
-## Das nähste Gerät ( egal welcher Anbierter und Fahrzeug ) 
- Das billigste in der Nähe 
+* Das billigste Fahrzeug in der Nähe anzeigen (unabhängig des Anbieter und der Fahrzeugklasse)
