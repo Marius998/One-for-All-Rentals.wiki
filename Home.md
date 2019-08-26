@@ -1,13 +1,12 @@
 # All-for-One-Rentals
 
-Entwicklungsprojekt WebDevelopment SS18/19
-
-Carlos,Felix,Marius
+© Carlos Bystron, Felix Günthner, Marius Hammer - 
+_Projekt im Rahmen des Kurses Webdevelopment an der Technischen Hochschule Köln - 2019_
 
 
 ## Hauptfunktionalität
 
-* Darstellen der Fahrzeuge Leihfahrzeuge verschiedener Anbieter in der Umgebung auf einer Karte
+* Darstellen verschiedener Leihfahrzeuge unterschiedlicher Anbieter in der Umgebung auf einer Karte
 
 * Filterfunktion 
 Leihanbieter auswählen (ggf. merken wen man gewählt hat für nächstes mal) 
